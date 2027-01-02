@@ -7,7 +7,7 @@ authors = [
     { name = "Gary Pennington", email = "garypen@gmail.com" }
 ]
 dependencies = [
-    "maturin==1.16.0",
+    "maturin==1.17.3",
     "pytest>=8.3.5",
 ]
 
